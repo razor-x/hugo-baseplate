@@ -80,6 +80,21 @@ Baseplate includes these files on every page that uses its layout.
 
 ## Customize your pages
 
+Baseplate's `home.html` and `single.html` layouts show the page title and content.
+The `list.html` layout also links to the pages in a section, taxonomy, or term.
+Hugo uses `all.html` as a fallback. It shows the title and content.
+
+To change just the homepage, create `layouts/home.html` and define the `main` block:
+
+```html
+{{ define "main" }}
+  {{ .Content }}
+{{ end }}
+```
+
+This omits the heading but keeps the surrounding `<main>` element, header, and footer.
+See the [example homepage](example/layouts/home.html) for a custom layout that also displays the page description.
+
 To provide a description for pages without their own, set it in `hugo.yaml`:
 
 ```yaml
