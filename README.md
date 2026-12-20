@@ -53,7 +53,7 @@ Welcome to my site.
 
 Run `hugo server` and open the local URL to see your homepage.
 
-To add navigation above your content, create `layouts/partials/header.html`:
+To add navigation above your content, create `layouts/_partials/header.html`:
 
 ```html
 <header>
@@ -61,7 +61,7 @@ To add navigation above your content, create `layouts/partials/header.html`:
 </header>
 ```
 
-To add a shared footer below your content, create `layouts/partials/footer.html`:
+To add a shared footer below your content, create `layouts/_partials/footer.html`:
 
 ```html
 <footer>
@@ -70,7 +70,7 @@ To add a shared footer below your content, create `layouts/partials/footer.html`
 ```
 
 To add your own content to the page's `<head>`,
-create `layouts/partials/head-extra.html`.
+create `layouts/_partials/head-extra.html`.
 For example:
 
 ```html
