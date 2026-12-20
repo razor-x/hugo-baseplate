@@ -8,7 +8,6 @@ disableKinds:
 
 params:
   description: A minimal Hugo Baseplate site
-  languageDir: rtl
   mainClass: content
   accentColor: rebeccapurple
   remoteCss:

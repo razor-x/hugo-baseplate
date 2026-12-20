@@ -87,7 +87,9 @@ params:
   description: Welcome to my site.
 ```
 
-For a right-to-left site, set `params.languageDir` to `rtl`.
+For right-to-left text, set `direction: rtl` in Hugo's configuration for that language.
+For example, set `languages.ar.direction` to `rtl` for Arabic.
+
 To suggest a color for the browser's interface, set `params.theme.color`:
 
 ```yaml

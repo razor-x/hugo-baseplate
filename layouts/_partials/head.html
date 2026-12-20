@@ -8,6 +8,5 @@
 {{ with .Description | default site.Params.description }}
 <meta name="description" content="{{ . }}">
 {{ end }}
-<meta property="og:locale" content="{{ site.Language.Locale | default "en-US" }}"/>
 {{ template "_internal/opengraph.html" . }}
 {{ template "_internal/twitter_cards.html" . }}

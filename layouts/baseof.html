@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="{{ site.Language.Locale | default "en-US" }}"
-  dir="{{ site.Params.languageDir | default "ltr"}}">
+  dir="{{ site.Language.Direction | default "ltr" }}">
   <head>
     {{ partial "head.html" . }}
     {{ if templates.Exists "_partials/head-extra.html" }}
