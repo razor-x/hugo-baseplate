@@ -4,7 +4,7 @@
 <meta name="theme-color" content="{{ . }}">
 {{ end }}
 <link rel="canonical" href="{{ .Permalink }}" />
-<title>{{ with .Params.Title }}{{ . }} | {{ end }}{{ site.Title }}</title>
+<title>{{ if and .Title (ne .Title site.Title) }}{{ .Title }} | {{ end }}{{ site.Title }}</title>
 {{ with .Description | default site.Params.description }}
 <meta name="description" content="{{ . }}">
 {{ end }}

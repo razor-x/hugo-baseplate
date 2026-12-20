@@ -185,15 +185,17 @@ hugo
 
 ### Quickstart
 
+With Hugo, Go, and [just](https://just.systems/) installed, run:
+
 ```sh
 git clone https://github.com/razor-x/hugo-baseplate.git
-cd hugo-baseplate/example
-hugo --panicOnWarning
+cd hugo-baseplate
+just build
 ```
 
 The example uses the module from your local checkout.
-Build it after changing the templates to check that they still render successfully.
-Run `hugo server` from `example/` to view your changes locally in the browser.
+`just build` fails on Hugo warnings, just as it does in CI.
+Run `just watch` to preview changes in your browser.
 
 ### Source code
 

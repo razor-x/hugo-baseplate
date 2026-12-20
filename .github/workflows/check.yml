@@ -20,7 +20,8 @@ jobs:
       - name: Setup Hugo
         uses: peaceiris/actions-hugo@v3
         with:
-          hugo-version: '0.165.0'
+          hugo-version: '0.172.4'
+      - name: Setup just
+        uses: extractions/setup-just@v4
       - name: Build example
-        working-directory: example
-        run: hugo --panicOnWarning
+        run: just build
