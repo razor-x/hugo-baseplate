@@ -146,7 +146,10 @@ The [example](example) uses Pico CSS and jQuery this way.
 Production builds fingerprint assets with content hashes for cache busting,
 so you can use long-lived cache headers while ensuring changed assets get new URLs.
 During local development with `hugo server`,
-Baseplate keeps filenames simple and requests readable versions of remote libraries to make debugging easier.
+Baseplate requests readable versions of remote libraries.
+The local URL includes the remote hostname and path, as in `/cdn.example.com/lib/main.js`.
+If the URL has a query string, Baseplate uses Hugo's generated filename in the same directory
+so different versions don't overwrite each other.
 If a remote asset references a source map, Baseplate downloads and serves that map with the asset.
 
 You can also use Hugo template expressions in your local CSS and JavaScript, for example,
